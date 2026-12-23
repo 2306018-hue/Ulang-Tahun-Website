@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Production build output (Netlify builds automatically via netlify.toml)
+dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+*.local
